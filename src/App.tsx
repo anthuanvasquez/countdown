@@ -141,12 +141,11 @@ function App() {
         </button>
       )}
 
-      {isFormOpen && (
-        <ActivityForm 
-          onAdd={handleAddActivity} 
-          onClose={() => setIsFormOpen(false)} 
-        />
-      )}
+      <ActivityForm 
+        isOpen={isFormOpen}
+        onOpenChange={setIsFormOpen}
+        onAdd={handleAddActivity} 
+      />
     </div>
   );
 }
